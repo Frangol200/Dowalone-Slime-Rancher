@@ -1,4 +1,4 @@
-# Dowalone-Slime-Rancher
+<img width="2172" height="724" alt="banner" src="https://github.com/user-attachments/assets/d7924467-9a60-424a-8e46-250dc2745f1a" />
 
 <div align="center">
 
